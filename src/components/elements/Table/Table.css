@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css?family=Reem%20Kufi%20Fun:700|Manrope:400');
+/* Table Container */
+.table-container {
+  overflow-x: auto; /* Changed from hidden to auto for scroll fallback */
+
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Table Styling */
+.custom-table {
+  width: 100%;
+  table-layout: fixed; /* Ensures column widths are respected */
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: rgba(240, 240, 240, 0.9);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table Text & Cell Behavior */
+.custom-table td,
+.custom-table th {
+  word-break: break-word;
+  white-space: normal;
+  overflow-wrap: break-word;
+  padding: clamp(6px, 2vw, 14px);
+  vertical-align: top;
+  font-family: "manrope"
+}
+
+/* Table Header */
+.custom-table th {
+  background-color: rgba(98, 149, 132, 0.85); /* Slightly transparent custom green */
+  color: white;
+  border: 2px solid white;
+  white-space: nowrap;
+}
+
+/* Alternate Row Styling */
+.custom-table tbody tr:nth-child(even) {
+  background-color: rgba(235, 235, 235, 0.9); 
+}
+
+/* Hover Effect for All Rows */
+.custom-table tbody tr:hover {
+  background-color: #629584; 
+  color: white;
+  transition: background 0.3s ease-in-out;
+}
+
+/* Borders for Cells */
+.custom-table td {
+  border: 2px solid #e0e0e0;
+  text-align: left;
+}
+
+/* Fixed width proportions */
+.custom-table td:first-child,
+.custom-table th:first-child {
+  width: 30%;
+}
+
+.custom-table td:last-child,
+.custom-table th:last-child {
+  width: 70%;
+}
+
+/* Rounded Corners */
+.custom-table tr:first-child th:first-child {
+  border-top-left-radius: 12px;
+}
+
+.custom-table tr:first-child th:last-child {
+  border-top-right-radius: 12px;
+}
+
+.custom-table tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+
+.custom-table tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .custom-table td:first-child,
+  .custom-table th:first-child {
+    width: 40%;
+  }
+
+  .custom-table td:last-child,
+  .custom-table th:last-child {
+    width: 60%;
+  }
+}
