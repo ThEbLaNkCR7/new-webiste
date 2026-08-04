@@ -3,6 +3,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import Table from "@/components/elements/Table/Table";
 import ButtonElement from "@/components/elements/Button/Button";
 import TitleWithContent from "@/components/elements/TitleWithContent/TitleWithContent";
+import { apiUrl } from "@/lib/api";
 
 const ProjectDetailsPage = () => {
   const navigate = useNavigate();
@@ -17,7 +18,7 @@ const ProjectDetailsPage = () => {
       setError(null);
 
       try {
-        const res = await fetch("/api/media");
+        const res = await fetch(apiUrl("/api/media"));
         if (!res.ok) throw new Error("Failed to fetch API");
 
         const data = await res.json();

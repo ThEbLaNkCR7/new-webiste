@@ -15,6 +15,7 @@ import { motion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import ProjectCard from "./ProjectCard";
+import { apiUrl } from "@/lib/api";
 
 const cardItemVariants = {
   hidden: { opacity: 0, scale: 0.8 },
@@ -79,7 +80,7 @@ const CompletedSubcategoryPage = () => {
       setError(null);
 
       try {
-        const res = await fetch("/api/media");
+        const res = await fetch(apiUrl("/api/media"));
         if (!res.ok) throw new Error("Failed to fetch projects");
 
         const data = await res.json();

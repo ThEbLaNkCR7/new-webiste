@@ -4,6 +4,7 @@ import ProjectCard from "./ProjectCard";
 import TitleWithContent from "@/components/elements/TitleWithContent/TitleWithContent";
 import { motion } from "framer-motion";
 import ButtonElement from "@/components/elements/Button/Button";
+import { apiUrl } from "@/lib/api";
 
 const MAIN_CATEGORIES = ["Ongoing Projects", "Completed Projects"];
 
@@ -27,7 +28,7 @@ const ProjectListPage = () => {
       setError(null);
 
       try {
-        const res = await fetch("/api/media");
+        const res = await fetch(apiUrl("/api/media"));
         if (!res.ok) throw new Error("Failed to fetch projects");
 
         const data = await res.json();

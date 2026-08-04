@@ -13,6 +13,7 @@ import {
 import { motion } from "framer-motion";
 import React, { useEffect, useMemo, useState } from "react";
 import Autoplay from "embla-carousel-autoplay";
+import { apiUrl } from "@/lib/api";
 
 const cardItemVariants = {
   hidden: { opacity: 0, scale: 0.8 },
@@ -56,7 +57,7 @@ const Gallery: React.FC = () => {
       setError(null);
 
       try {
-        const res = await fetch("/api/gallery");
+        const res = await fetch(apiUrl("/api/gallery"));
         const result = await res.json();
 
         if (!result?.success) {
