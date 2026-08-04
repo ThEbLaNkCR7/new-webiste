@@ -51,7 +51,7 @@ export function Carousel() {
         <motion.div
           initial={{ height: 0, opacity: 0 }}
           animate={{ height: expanded ? "auto" : 0, opacity: expanded ? 1 : 0 }}
-          transition={{ duration: 0.7, ease: "easeInOut" }}
+          transition={{ duration: 0.7, ease: "easeInOut" as const }}
           className="overflow-hidden text-base sm:text-lg text-justify"
         >
           {expanded && (

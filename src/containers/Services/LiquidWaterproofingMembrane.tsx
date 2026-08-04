@@ -10,7 +10,7 @@ import CustomLists from "@/components/elements/CustomLists/CustomLists"
 const fadeInUp = {
   initial: { opacity: 0, y: 50 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 1, ease: "easeOut" },
+  transition: { duration: 1, ease: "easeOut" as const },
   viewport: { once: false, amount: 0.2 },
 };
 

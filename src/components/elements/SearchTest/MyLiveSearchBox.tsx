@@ -1,28 +1,25 @@
-import { FC, useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
-interface Product {
+interface SearchItem {
     linkUrl: string;
-    imageUrl: string;
     cardTitle: string;
-    cardContent: string;
-    category: string;
 }
 
-interface Props {
-    results?: Product[];
-    renderItem(item: Product): JSX.Element;
+interface Props<T extends SearchItem> {
+    results?: T[];
+    renderItem(item: T): JSX.Element;
     onChange?: React.ChangeEventHandler<HTMLInputElement>;
-    onSelect?: (item: Product) => void;
+    onSelect?: (item: T) => void;
     value?: string;
 }
 
-const MyLiveSearch: FC<Props> = ({
+function MyLiveSearch<T extends SearchItem>({
     results = [],
     renderItem,
     value,
     onChange,
     onSelect,
-}: Props) => {
+}: Props<T>) {
     const [focusedIndex, setFocusedIndex] = useState(-1);
     const [selectedProductUrl, setSelectedProductUrl] = useState<string | null>(null); // Store selected product URL
     const resultContainer = useRef<HTMLDivElement>(null);
@@ -138,6 +135,6 @@ const MyLiveSearch: FC<Props> = ({
             )}
         </div>
     );
-};
+}
 
 export default MyLiveSearch;

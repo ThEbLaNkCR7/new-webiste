@@ -33,8 +33,8 @@ const CookiePolicy = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="This Cookie Policy explains how Sheel Waterproofing Nepal Pvt. Ltd. uses cookies and similar technologies on our website to enhance your experience." />
@@ -49,8 +49,8 @@ const CookiePolicy = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="Cookies are small data files stored on your device that help websites remember your preferences and improve user experience." />
@@ -65,8 +65,8 @@ const CookiePolicy = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <CustomLists
@@ -91,8 +91,8 @@ const CookiePolicy = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="You can manage or disable cookies through your browser settings. Please note that disabling cookies may affect the functionality of our website." />

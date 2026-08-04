@@ -22,7 +22,7 @@ const cardItemVariants = {
     scale: 1.02,
     transition: {
       duration: 0.6,
-      ease: "easeOut",
+      ease: "easeOut" as const,
     },
   },
 };
@@ -31,7 +31,7 @@ const hoverVariants = {
   scale: 1.05,
   boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.15)",
   transition: {
-    type: "spring",
+    type: "spring" as const,
     stiffness: 300,
     damping: 20,
     duration: 0.4,

@@ -25,7 +25,7 @@ export default function ButtonElement({
       ? {
           scale: 1.08,
           transition: {
-            type: "spring",
+            type: "spring" as const,
             stiffness: 220,
             damping: 24,
             duration: 0.4,
@@ -34,7 +34,7 @@ export default function ButtonElement({
       : {
           scale: 1.03,
           transition: {
-            type: "spring",
+            type: "spring" as const,
             stiffness: 250,
             damping: 26,
             duration: 0.2,
@@ -71,7 +71,7 @@ export default function ButtonElement({
         animate={{ width: hovered ? "100%" : "0%" }}
         transition={{
           duration: animationConfig.transition.duration,
-          ease: "easeOut",
+          ease: "easeOut" as const,
         }}
         style={{ zIndex: 10 }}
       />

@@ -15,7 +15,7 @@ const cardItemVariants = {
     scale: 1,
     transition: {
       duration: 0.6,
-      ease: "easeOut",
+      ease: "easeOut" as const,
     },
   },
 };
@@ -179,7 +179,7 @@ useEffect(() => {
                   exit={{ opacity: 0, y: -10 }}
                   transition={{
                     duration: transitionDuration,
-                    ease: "easeOut",
+                    ease: "easeOut" as const,
                     delay: transitionDuration * 1.5,
                   }}
                   className="absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-sm mt-1 shadow-lg z-20 flex flex-col"
@@ -192,7 +192,7 @@ useEffect(() => {
                         scale: 1.05,
                         boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.15)",
                         transition: {
-                          type: "spring",
+                          type: "spring" as const,
                           stiffness: 300,
                           damping: 20,
                           duration: 0.4,
@@ -222,7 +222,7 @@ useEffect(() => {
       <div className="2xl:px-40 xl:px-35 lg:px-30 md:px-20 px-5 ">
         <motion.div
           animate={{ marginTop: dropdownOpen ? dropdownHeight : 40 }}
-          transition={{ duration: transitionDuration, ease: "easeOut" }}
+          transition={{ duration: transitionDuration, ease: "easeOut" as const }}
           className="transition-all duration-500 max-w-[1200px] mx-auto"
         >
           <motion.div

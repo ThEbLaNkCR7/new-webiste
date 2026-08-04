@@ -132,7 +132,7 @@ function NavbarOld() {
                     ? { scale: 1.1, opacity: 1 }
                     : { scale: 0.95, opacity: 0.8 }
                 }
-                transition={{ type: 'spring', stiffness: 300, damping: 20 }}
+                transition={{ type: 'spring' as const, stiffness: 300, damping: 20 }}
               >
 
               <NavLink
@@ -158,7 +158,7 @@ function NavbarOld() {
                     className='absolute bottom-0 left-0 w-full h-[1px] bg-white origin-left'
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: hoveredIndex === i ? 1 : 0 }}
-                    transition={{ duration: 0.3, ease: 'easeOut' }}
+                    transition={{ duration: 0.3, ease: 'easeOut' as const }}
                     style={{ transformOrigin: 'left', display: 'block' }}
                   />
                 </span>

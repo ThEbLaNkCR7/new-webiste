@@ -33,7 +33,7 @@ const FadeInSection: React.FC<FadeInSectionProps> = ({
       x: 0,
       transition: {
         duration,
-        ease: "easeOut",
+        ease: "easeOut" as const,
         delay,
       },
     },

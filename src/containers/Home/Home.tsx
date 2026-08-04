@@ -12,14 +12,14 @@ import ButtonElement from "@/components/elements/Button/Button";
 const fadeInUp = {
   initial: { opacity: 0, y: 50 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.5, ease: "easeOut" },
+  transition: { duration: 0.5, ease: "easeOut" as const },
   viewport: { once: false },
 };
 
 const fadeInLeft = {
   initial: { opacity: 0, x: -100 },
   whileInView: { opacity: 1, x: 0 },
-  transition: { duration: 0.5, ease: "easeOut" },
+  transition: { duration: 0.5, ease: "easeOut" as const },
   viewport: { once: false },
 };
 
@@ -187,7 +187,7 @@ const Home = () => {
                 <motion.div
                   initial={{ opacity: 0, x: -50 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
+                  transition={{ duration: 0.8, ease: "easeOut" as const, delay: 0.15 }}
                   className="w-full lg:w-1/2 flex-grow"
                 >
                   <iframe
@@ -205,14 +205,14 @@ const Home = () => {
                 <motion.div
                   initial={{ opacity: 0, x: 50 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+                  transition={{ duration: 0.8, ease: "easeOut" as const, delay: 0.2 }}
                   className="w-full lg:w-1/2 flex justify-start items-start flex-grow"
                 >
                   <div className="w-full px-2 sm:px-4 max-w-[clamp(300px, 100%, 600px)]">
                     <motion.p
                       initial={{ opacity: 0, y: 30 }}
                       animate={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+                      transition={{ duration: 0.8, ease: "easeOut" as const, delay: 0.2 }}
                       className="text-custom-secolor lg:text-center pb-4 animate-pulse title-text-size font-extrabold text-left"
                     >
                       Enquire Now
@@ -221,7 +221,7 @@ const Home = () => {
                     <motion.form
                       initial={{ opacity: 0 }}
                       animate={{ opacity: 1 }}
-                      transition={{ duration: 0.8, ease: "easeOut", delay: 0.5 }}
+                      transition={{ duration: 0.8, ease: "easeOut" as const, delay: 0.5 }}
                       id="contact-form"
                       onSubmit={handleSubmit} // ajax submit with validation
                       className="flex flex-col gap-4 w-full"

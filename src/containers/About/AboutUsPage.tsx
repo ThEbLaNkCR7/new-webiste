@@ -41,9 +41,9 @@ const AboutUsPage = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
+              ease: "easeOut" as const,
               delay: 0.5,
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
           <Paragraph content={
@@ -70,9 +70,9 @@ const AboutUsPage = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
+              ease: "easeOut" as const,
               delay: 1,
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
           <Paragraph content={
@@ -90,9 +90,9 @@ const AboutUsPage = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
+              ease: "easeOut" as const,
               delay: 1.5,
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
           <Paragraph content={
@@ -112,9 +112,9 @@ const AboutUsPage = () => {
             }}
             transition={{
               duration: 0.5,
-              ease: "easeOut",
+              ease: "easeOut" as const,
               delay: 2,
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
           <Paragraph content={

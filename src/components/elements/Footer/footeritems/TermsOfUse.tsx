@@ -32,8 +32,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="Welcome to the official website of Sheel Waterproofing Nepal Pvt. Ltd. ('Company,' 'we,' 'us,' or 'our'). By accessing or using our website, you agree to be bound by the following terms and conditions. If you do not agree to these Terms of Use, please do not use our site." />
@@ -47,8 +47,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="You agree to use this website only for lawful purposes and in accordance with all applicable laws and regulations. You may not use this site:" />
@@ -72,8 +72,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="All content on this website, including text, graphics, logos, images, and software, is the property of Sheel Waterproofing Nepal Pvt. Ltd. and is protected by copyright, trademark, and other applicable laws." />
@@ -87,8 +87,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="This website and its content are provided on an 'as is' and 'as available' basis. We make no warranties, expressed or implied, regarding the accuracy, reliability, or availability of the information on this site." />
@@ -102,8 +102,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="In no event shall Sheel Waterproofing Nepal Pvt. Ltd. be liable for any direct, indirect, incidental, or consequential damages resulting from your use of or inability to use this website." />
@@ -117,8 +117,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="Our site may contain links to third-party websites. We are not responsible for the content or practices of any linked site and encourage you to review their terms and privacy policies." />
@@ -132,8 +132,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="We reserve the right to update or modify these Terms of Use at any time without prior notice. Continued use of the site constitutes acceptance of the modified terms." />
@@ -147,8 +147,8 @@ const TermsOfUse = () => {
               visible: { opacity: 1, scale: 1 },
             }}
             transition={{
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="For questions regarding these Terms of Use, please contact us at:" />

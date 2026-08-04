@@ -33,8 +33,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="At Sheel Waterproofing Nepal Pvt. Ltd., we are committed to protecting your privacy. This Privacy Policy outlines how we collect, use, and protect your personal information." />
@@ -49,8 +49,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <CustomLists
@@ -74,8 +74,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <CustomLists
@@ -99,8 +99,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="We implement industry-standard security measures to protect your data from unauthorized access, alteration, or disclosure." />
@@ -115,8 +115,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="We do not sell or rent your personal information. We may share your data only with trusted third parties who assist us in operating our website or providing services, under strict confidentiality agreements." />
@@ -131,8 +131,8 @@ const PrivacyPolicy = () => {
             }}
             transition={{
               duration: 0,
-              ease: "easeOut",
-              scale: { type: "spring", stiffness: 100, damping: 10 },
+              ease: "easeOut" as const,
+              scale: { type: "spring" as const, stiffness: 100, damping: 10 },
             }}
           >
             <Paragraph content="You have the right to access, update, or delete your personal data. To exercise these rights, please contact us at the email below." />
