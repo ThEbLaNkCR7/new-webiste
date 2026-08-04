@@ -13,6 +13,7 @@ interface ProjectCardProps {
   title: string;
   category?: string;
   projectId?: string;
+  type?: "image" | "video" | string;
 }
 
 const cardItemVariants = {
@@ -38,19 +39,16 @@ const hoverVariants = {
   },
 };
 
-const ProjectCard: React.FC<ProjectCardProps> = ({ projectId, slug, imageUrl, title }) => {
+const ProjectCard: React.FC<ProjectCardProps> = ({
+  projectId,
+  imageUrl,
+  title,
+  type = "image",
+}) => {
   const navigate = useNavigate();
 
-  // const handleClick = () => {
-  //   if (slug) {
-  //     navigate(`/projects/${slug}`);
-  //   } else if (id) {
-  //     navigate(`/projects/${id}`);
-  //   }
-  // };
-
   const handleClick = () => {
-     if (projectId) {
+    if (projectId) {
       navigate(`/projects/${projectId}`);
     }
   };
@@ -69,13 +67,29 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ projectId, slug, imageUrl, ti
           onClick={handleClick}
         >
           <CardItem translateZ={5} className="flex-shrink-0">
-            <div className="w-full aspect-[4/3] overflow-hidden rounded-t-lg">
-              <img
-                src={imageUrl}
-                alt={title}
-                className="block w-full h-full object-cover"
-                draggable={false}
-              />
+            <div className="relative w-full aspect-[4/3] overflow-hidden rounded-t-lg bg-gray-100">
+              {type === "video" ? (
+                <>
+                  <video
+                    src={imageUrl}
+                    muted
+                    playsInline
+                    preload="metadata"
+                    className="block w-full h-full object-cover"
+                  />
+                  <span className="absolute left-2 top-2 rounded bg-black/70 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
+                    Video
+                  </span>
+                </>
+              ) : (
+                <img
+                  src={imageUrl}
+                  alt={title}
+                  loading="lazy"
+                  className="block w-full h-full object-cover"
+                  draggable={false}
+                />
+              )}
             </div>
           </CardItem>
           <CardItem
